@@ -1,0 +1,38 @@
+{
+  "ano_pessoal": {
+    "1": "Ano de novos começos, iniciativa e independência. É o momento de plantar novas sementes.",
+    "2": "Ano de paciência, cooperação e sensibilidade. Relacionamentos e parcerias ganham destaque.",
+    "3": "Ano de expressão criativa, comunicação e expansão social. Momento de alegria e otimismo.",
+    "4": "Ano de trabalho duro, organização e construção de bases sólidas para o futuro.",
+    "5": "Ano de mudanças, liberdade, viagens e novas experiências. Quebra de rotinas.",
+    "6": "Ano focado na família, responsabilidade doméstica, amor e harmonia no lar.",
+    "7": "Ano de introspecção, estudo, análise espiritual e busca por conhecimento interior.",
+    "8": "Ano de poder, realização material, finanças e colheita dos esforços anteriores.",
+    "9": "Ano de conclusão, desapego e humanitarismo. Finalização de ciclos para dar lugar ao novo."
+  },
+  "mes_pessoal": {
+    "1": "Mês de iniciar projetos e tomar a dianteira.",
+    "2": "Mês de espera, diplomacia e atenção aos detalhes emocionais.",
+    "3": "Mês de criatividade, socialização e expressão alegre.",
+    "4": "Mês de foco, disciplina e resolução prática de problemas.",
+    "5": "Mês de imprevistos, liberdade e necessidade de adaptação.",
+    "6": "Mês de ajustes familiares, responsabilidades e cuidado com os outros.",
+    "7": "Mês de reflexão, análise e busca por respostas interiores.",
+    "8": "Mês de colheita financeira, reconhecimento e poder pessoal.",
+    "9": "Mês de encerramentos, perdão e limpeza emocional.",
+    "11": "Mês Mestre de intuição elevada, iluminação espiritual e insights poderosos. Mantenha a calma e confie nos sinais."
+  },
+  "dia_pessoal": {
+    "1": "Dia para agir com independência e tomar decisões.",
+    "2": "Dia para cooperar, ouvir e agir com diplomacia.",
+    "3": "Dia para se expressar, criar e socializar.",
+    "4": "Dia para organizar, planejar e trabalhar com foco.",
+    "5": "Dia para mudanças rápidas, comunicação e versatilidade.",
+    "6": "Dia para cuidar da família, resolver assuntos domésticos e amar.",
+    "7": "Dia para estudar, meditar e buscar a solidão construtiva.",
+    "8": "Dia para lidar com finanças, autoridade e metas materiais.",
+    "9": "Dia para finalizar tarefas, doar e deixar ir o que não serve mais.",
+    "11": "Dia Mestre de alta sensibilidade e intuição. Ideias brilhantes podem surgir. Evite o estresse.",
+    "22": "Dia Mestre de poder de manifestação. Capacidade de transformar sonhos grandes em realidade concreta."
+  }
+}

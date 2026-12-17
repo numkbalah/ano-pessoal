@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numkbalah | Frequências Pessoais</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Fonte mística e elegante -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="stars"></div>
+    <div class="glow"></div>
+
+    <main class="container">
+        <header class="header">
+            <h1>✨ Numkbalah</h1>
+            <p class="subtitle">Descubra as Frequências do seu Ano, Mês e Dia Pessoal</p>
+        </header>
+
+        <section class="social-links">
+            <a href="https://www.instagram.com/numkbalah/#" target="_blank" class="btn-social instagram">
+                <span>📷</span> Siga no Instagram
+            </a>
+            <a href="https://wa.me/5571997161505" target="_blank" class="btn-social whatsapp">
+                <span>💬</span> Fale no WhatsApp
+            </a>
+        </section>
+
+        <section class="calculator-card">
+            <form id="calcForm">
+                <div class="input-group">
+                    <label for="data_nasc">Data de Nascimento</label>
+                    <input type="text" id="data_nasc" name="data_nasc" placeholder="DD/MM/AAAA" maxlength="10" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="data_ref">Data de Referência</label>
+                    <input type="text" id="data_ref" name="data_ref" placeholder="DD/MM/AAAA" maxlength="10" required>
+                </div>
+
+                <button type="submit" class="btn-calculate">Calcular Frequências</button>
+            </form>
+
+            <div id="loading" class="hidden">Consultando os astros...</div>
+            <div id="error" class="hidden error-msg"></div>
+
+            <div id="resultados" class="resultados-ciclos hidden">
+                <h2>✨ Suas Frequências Pessoais</h2>
+                <p class="observacao" id="obs-aniversario"></p>
+
+                <div class="ciclo-item">
+                    <div class="ciclo-header">
+                        <span class="icon">📅</span>
+                        <h3>Ano Pessoal: <span id="res-ano" class="numero-destaque"></span></h3>
+                    </div>
+                    <p class="descricao" id="desc-ano"></p>
+                </div>
+
+                <div class="ciclo-item">
+                    <div class="ciclo-header">
+                        <span class="icon">🌙</span>
+                        <h3>Mês Pessoal: <span id="res-mes" class="numero-destaque"></span></h3>
+                    </div>
+                    <p class="descricao" id="desc-mes"></p>
+                </div>
+
+                <div class="ciclo-item">
+                    <div class="ciclo-header">
+                        <span class="icon">☀️</span>
+                        <h3>Dia Pessoal: <span id="res-dia" class="numero-destaque"></span></h3>
+                    </div>
+                    <p class="descricao" id="desc-dia"></p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>© 2026 Numkbalah. Todos os direitos reservados.</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
