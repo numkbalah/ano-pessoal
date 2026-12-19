@@ -31,6 +31,20 @@ document.addEventListener('DOMContentLoaded', () => {
         return num;
     }
 
+    // 1. Função para o ANO PESSOAL: Reduz ESTRITAMENTE a 1-9 (ignora mestres 11 e 22)
+    function reduzirParaDigitoUnico(num) {
+        while (num > 9) {
+            let soma = 0;
+            let temp = num;
+            while (temp > 0) {
+                soma += temp % 10;
+                temp = Math.floor(temp / 10);
+            }
+            num = soma;
+        }
+        return num; // Sempre retornará entre 1 e 9
+    }
+
     // Função para parsear data DD/MM/AAAA
     function parseData(dataStr) {
         const partes = dataStr.split('/');
@@ -82,7 +96,8 @@ document.addEventListener('DOMContentLoaded', () => {
             const anoReferencia = jaFezAniversario ? ref.ano : (ref.ano - 1);
 
             // Cálculos
-            const anoPessoal = reduzirNumeroCiclo(nasc.dia + nasc.mes + anoReferencia);
+            // Ano Pessoal: Soma dia + mês + ano de referência, e reduz SEMPRE a 1-9
+            const anoPessoal = reduzirParaDigitoUnico(nasc.dia + nasc.mes + anoReferencia);           
             const mesPessoal = reduzirNumeroCiclo(anoPessoal + ref.mes);
             const diaPessoal = reduzirNumeroCiclo(mesPessoal + ref.dia);
 
